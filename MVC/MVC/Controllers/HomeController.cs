@@ -11,14 +11,9 @@ namespace MVC.Controllers
             return View();
         }
 
-        public IActionResult Privacy()
-        {
-            return View();
-        }
-
         public IActionResult studentProfile()
         {
-             Class info = new Class();
+            Class info = new Class();
             info.FirstName1 = "Chermae";
             info.LastName1 = "Borigas";
             info.MiddleName1 = "Palmes";
@@ -45,6 +40,11 @@ namespace MVC.Controllers
 
 
             return View(info);
+        }
+
+        public IActionResult Private()
+        {
+            return View();
         }
 
         [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
