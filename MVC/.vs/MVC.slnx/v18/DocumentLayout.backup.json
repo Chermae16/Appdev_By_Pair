@@ -1,22 +1,22 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\maria\\source\\repos\\Appdev_By_Pair\\MVC\\",
+  "WorkspaceRootPath": "C:\\Users\\Chermae Borigas\\OneDrive\\Desktop\\Appdev_By_Pair\\MVC\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|c:\\users\\maria\\source\\repos\\appdev_by_pair\\mvc\\mvc\\views\\home\\francis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\home\\francis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|c:\\users\\maria\\source\\repos\\appdev_by_pair\\mvc\\mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "AbsoluteMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|c:\\users\\chermae borigas\\onedrive\\desktop\\appdev_by_pair\\mvc\\mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|c:\\users\\maria\\source\\repos\\appdev_by_pair\\mvc\\mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|c:\\users\\chermae borigas\\onedrive\\desktop\\appdev_by_pair\\mvc\\mvc\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|solutionrelative:mvc\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|c:\\users\\chermae borigas\\onedrive\\desktop\\appdev_by_pair\\mvc\\mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|solutionrelative:mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|c:\\users\\maria\\source\\repos\\appdev_by_pair\\mvc\\mvc\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|solutionrelative:mvc\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|c:\\users\\chermae borigas\\onedrive\\desktop\\appdev_by_pair\\mvc\\mvc\\views\\home\\francis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{49A22FD4-FC39-D5A1-2992-E6C456843950}|MVC\\MVC.csproj|solutionrelative:mvc\\views\\home\\francis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,64 +26,70 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\maria\\source\\repos\\Appdev_By_Pair\\MVC\\MVC\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "MVC\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\maria\\source\\repos\\Appdev_By_Pair\\MVC\\MVC\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "MVC\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-02T12:10:29.315Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Class.cs",
-              "DocumentMoniker": "C:\\Users\\maria\\source\\repos\\Appdev_By_Pair\\MVC\\MVC\\Models\\Class.cs",
-              "RelativeDocumentMoniker": "MVC\\Models\\Class.cs",
-              "ToolTip": "C:\\Users\\maria\\source\\repos\\Appdev_By_Pair\\MVC\\MVC\\Models\\Class.cs",
-              "RelativeToolTip": "MVC\\Models\\Class.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-02T12:09:09.83Z",
-              "IsPinned": true
-            },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\Users\\maria\\source\\repos\\Appdev_By_Pair\\MVC\\MVC\\Controllers\\HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Chermae Borigas\\OneDrive\\Desktop\\Appdev_By_Pair\\MVC\\MVC\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "MVC\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\Users\\maria\\source\\repos\\Appdev_By_Pair\\MVC\\MVC\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Chermae Borigas\\OneDrive\\Desktop\\Appdev_By_Pair\\MVC\\MVC\\Controllers\\HomeController.cs",
               "RelativeToolTip": "MVC\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAAUwA0AAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-10-02T12:03:25.579Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\Chermae Borigas\\OneDrive\\Desktop\\Appdev_By_Pair\\MVC\\MVC\\Models\\Class.cs",
+              "RelativeDocumentMoniker": "MVC\\Models\\Class.cs",
+              "ToolTip": "C:\\Users\\Chermae Borigas\\OneDrive\\Desktop\\Appdev_By_Pair\\MVC\\MVC\\Models\\Class.cs",
+              "RelativeToolTip": "MVC\\Models\\Class.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-02T12:09:09.83Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Francis.cshtml",
+              "DocumentMoniker": "C:\\Users\\Chermae Borigas\\OneDrive\\Desktop\\Appdev_By_Pair\\MVC\\MVC\\Views\\Home\\Francis.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Home\\Francis.cshtml",
+              "ToolTip": "C:\\Users\\Chermae Borigas\\OneDrive\\Desktop\\Appdev_By_Pair\\MVC\\MVC\\Views\\Home\\Francis.cshtml",
+              "RelativeToolTip": "MVC\\Views\\Home\\Francis.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-10-03T13:32:18.242Z",
               "IsPinned": true
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Francis.cshtml",
-              "DocumentMoniker": "C:\\Users\\maria\\source\\repos\\Appdev_By_Pair\\MVC\\MVC\\Views\\Home\\Francis.cshtml",
-              "RelativeDocumentMoniker": "MVC\\Views\\Home\\Francis.cshtml",
-              "ToolTip": "C:\\Users\\maria\\source\\repos\\Appdev_By_Pair\\MVC\\MVC\\Views\\Home\\Francis.cshtml",
-              "RelativeToolTip": "MVC\\Views\\Home\\Francis.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABIAAAAAAAAAA==",
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Chermae Borigas\\OneDrive\\Desktop\\Appdev_By_Pair\\MVC\\MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "MVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Chermae Borigas\\OneDrive\\Desktop\\Appdev_By_Pair\\MVC\\MVC\\Views\\Shared\\_Layout.cshtml*",
+              "RelativeToolTip": "MVC\\Views\\Shared\\_Layout.cshtml*",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAABYAAAAtAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-10-03T13:32:18.242Z",
+              "WhenOpened": "2026-10-02T12:10:29.315Z",
               "IsPinned": true,
               "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
             }
           ]
         }
